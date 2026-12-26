@@ -52,4 +52,4 @@ kubectl apply -f ./argocd/applications.yaml
 
 ## Source du projet
 
-Adapté depuis https://github.com/mayssadhahri1/tp5-helm-argocd
+Projet initial : Mayssa Dhahri. Adaptation : Malek Bejaoui.
