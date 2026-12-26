@@ -2,7 +2,7 @@ replicaCount: 1
 
 # Interface React (l'URL de l'API, http://localhost:9000, est fixee au build)
 image:
-  repository: mayssadhahri1/mern-client
+  repository: malekbejaoui1/mern-client
   pullPolicy: IfNotPresent
   tag: "latest"
 

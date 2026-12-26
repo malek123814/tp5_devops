@@ -2,7 +2,7 @@ replicaCount: 2
 
 # API Node.js / Express
 image:
-  repository: mayssadhahri1/mern-server
+  repository: malekbejaoui1/mern-server
   pullPolicy: IfNotPresent
   tag: "latest"
 
