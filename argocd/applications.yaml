@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/VOTRE-COMPTE/tp5-helm-argocd.git
+    repoURL: https://github.com/mayssadhahri1/tp5-helm-argocd.git
     targetRevision: main
     path: mern-charts/mongodb
   destination:
@@ -25,7 +25,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/VOTRE-COMPTE/tp5-helm-argocd.git
+    repoURL: https://github.com/mayssadhahri1/tp5-helm-argocd.git
     targetRevision: main
     path: mern-charts/server
   destination:
@@ -44,7 +44,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/VOTRE-COMPTE/tp5-helm-argocd.git
+    repoURL: https://github.com/mayssadhahri1/tp5-helm-argocd.git
     targetRevision: main
     path: mern-charts/client
   destination:
