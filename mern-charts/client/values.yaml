@@ -1,0 +1,51 @@
+replicaCount: 1
+
+# Interface React (l'URL de l'API, http://localhost:9000, est fixee au build)
+image:
+  repository: mayssadhahri1/mern-client
+  pullPolicy: IfNotPresent
+  tag: "latest"
+
+imagePullSecrets: []
+nameOverride: ""
+fullnameOverride: ""
+
+serviceAccount:
+  create: true
+  automount: true
+  annotations: {}
+  name: ""
+
+podAnnotations: {}
+podLabels: {}
+podSecurityContext: {}
+securityContext: {}
+
+# LoadBalancer : Docker Desktop expose le service sur localhost:3000
+service:
+  type: LoadBalancer
+  port: 3000
+
+ingress:
+  enabled: false
+
+httpRoute:
+  enabled: false
+
+resources: {}
+
+livenessProbe:
+  tcpSocket:
+    port: http
+readinessProbe:
+  tcpSocket:
+    port: http
+
+autoscaling:
+  enabled: false
+
+volumes: []
+volumeMounts: []
+nodeSelector: {}
+tolerations: []
+affinity: {}

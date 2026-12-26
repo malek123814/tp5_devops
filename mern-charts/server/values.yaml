@@ -1,0 +1,58 @@
+replicaCount: 1
+
+# API Node.js / Express
+image:
+  repository: mayssadhahri1/mern-server
+  pullPolicy: IfNotPresent
+  tag: "latest"
+
+imagePullSecrets: []
+nameOverride: ""
+fullnameOverride: ""
+
+serviceAccount:
+  create: true
+  automount: true
+  annotations: {}
+  name: ""
+
+podAnnotations: {}
+podLabels: {}
+podSecurityContext: {}
+securityContext: {}
+
+# LoadBalancer : Docker Desktop expose le service sur localhost:9000
+service:
+  type: LoadBalancer
+  port: 9000
+
+# Variables lues par conn.js et server.js
+env:
+  - name: PORT
+    value: "9000"
+  - name: MONGO_URI
+    value: "mongodb://mongodb:27017/todos"
+
+ingress:
+  enabled: false
+
+httpRoute:
+  enabled: false
+
+resources: {}
+
+livenessProbe:
+  tcpSocket:
+    port: http
+readinessProbe:
+  tcpSocket:
+    port: http
+
+autoscaling:
+  enabled: false
+
+volumes: []
+volumeMounts: []
+nodeSelector: {}
+tolerations: []
+affinity: {}
