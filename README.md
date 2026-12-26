@@ -50,6 +50,7 @@ kubectl apply -f ./argocd/applications.yaml
 
 À COMPLÉTER
 
-## Source du projet
+## Origine du projet
 
-Projet initial : Mayssa Dhahri. Adaptation : Malek Bejaoui.
+Adaptation d’un dépôt existant.
+
